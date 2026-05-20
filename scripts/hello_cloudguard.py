@@ -1,0 +1,1 @@
+print("CloudGuard Lab started") 
