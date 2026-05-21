@@ -10,3 +10,21 @@ A beginner cloud security monitoring and learning project focused on:
 
 ## Goal
 Build practical cloud security skills through hands-on labs and projects.
+## Current Progress
+
+### Completed
+- Project structure setup
+- Initial GitHub repository
+- Networking notes
+- Python network information script
+
+### Learning Focus
+- Networking fundamentals
+- Linux
+- AWS Cloud
+- Cloud Security
+## Completed Networking Concepts
+- DNS basics
+- TCP/IP fundamentals
+- TCP connection testing
+- Packet capture using Wireshark
