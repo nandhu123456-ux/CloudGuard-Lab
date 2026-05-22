@@ -28,3 +28,14 @@ Build practical cloud security skills through hands-on labs and projects.
 - TCP/IP fundamentals
 - TCP connection testing
 - Packet capture using Wireshark
+## Networking Progress
+- DNS fundamentals
+- TCP/IP basics
+- Port scanning basics
+- HTTP/HTTPS understanding
+- Packet capture using Wireshark
+## Cloud Infrastructure Progress
+- Deployed Ubuntu EC2 server
+- Connected via SSH
+- Installed NGINX web server
+- Hosted public webpage on AWS
