@@ -39,3 +39,7 @@ Build practical cloud security skills through hands-on labs and projects.
 - Connected via SSH
 - Installed NGINX web server
 - Hosted public webpage on AWS
+## Cloud Security Monitoring
+- Enabled AWS CloudTrail
+- Monitored AWS activity logs
+- Observed API events and user actions
